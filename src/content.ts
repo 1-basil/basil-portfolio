@@ -217,5 +217,5 @@ export const about = {
 export const outro = {
   id: 'contact',
   name: 'Get in touch',
-  body: 'If you have something you want built, I’d like to hear about it.',
+  body: 'Want to talk about a project or a role? I’d like to hear from you.',
 }
