@@ -4,7 +4,7 @@
  */
 export const site = {
   name: 'Basil S',
-  title: 'Basil S, full-stack developer',
+  title: 'Basil S',
   description:
     'Portfolio of Basil S, a full-stack developer and computer science student who builds web platforms and mobile apps, from pitch-deck software for an angel network to augmented reality.',
   url: 'https://basil-portfolio.amplify.app', // e.g. https://basil.is-a.dev  (used for link previews)
