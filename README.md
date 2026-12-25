@@ -26,19 +26,13 @@ Needs Node 22 or newer.
 Empty contact fields in `src/content.ts` stay off the page. For a résumé, put `resume.pdf`
 in `public/` and set `resume: './resume.pdf'`.
 
-Once the site has an address, set `site.url` so shared links show the preview image (`public/og.jpg`).
+`site.url` holds the live address, which link previews use to find `public/og.jpg`.
 
-## Put it online
+## Hosting
 
-**AWS Amplify:** push this folder to GitHub, create an app in the Amplify console, and pick the
-repository and the `main` branch. `amplify.yml` holds the build settings. Every push redeploys.
-
-**Any other static host** (Cloudflare Pages, GitHub Pages, Netlify): build command
-`npm run build`, output folder `dist`.
-
-**basil.is-a.dev:** put the site online first, then open a pull request on
-[is-a-dev/register](https://github.com/is-a-dev/register) following
-[their docs](https://docs.is-a.dev). They ask people not to use AI to write the request.
+Live at [basil-portfolio.amplify.app](https://basil-portfolio.amplify.app) on AWS Amplify, with the
+build settings in `amplify.jsonc`. Every push to `main` updates the live site. Pushes to other
+branches update the preview site.
 
 ## Accessibility
 
