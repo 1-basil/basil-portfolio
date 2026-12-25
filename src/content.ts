@@ -165,9 +165,12 @@ export const offline = {
     },
     {
       name: 'CrisisNet',
-      body: 'A disaster-alert app designed to pass verified warnings from phone to phone when the network is down, and to show each warning only once.',
-      stack: ['Flutter', 'Firebase', 'OpenStreetMap'],
-      links: [{ label: 'CrisisNet on GitHub', href: 'https://github.com/1-basil/crisisNet' }],
+      body: 'An Android app that shows earthquakes, floods and cyclones near you and sounds an alarm for close ones. The map works offline, and it’s built to pass alerts from phone to phone when the network is down. Team project.',
+      stack: ['Flutter', 'Nearby Connections', 'Firebase'],
+      links: [
+        { label: 'Download CrisisNet', href: 'https://github.com/1-basil/crisisNet/releases/latest' },
+        { label: 'CrisisNet on GitHub', href: 'https://github.com/1-basil/crisisNet' },
+      ],
     },
   ],
 }
@@ -194,7 +197,7 @@ export const more: {
     },
     {
       name: 'askput',
-      body: 'My Python library for terminal programs. It asks a question, checks the answer, and asks again until it’s valid.',
+      body: 'My small Python library for safe, validated console input. One line asks for a number, email, password or menu choice and repeats until the answer is valid, so you don’t have to write the try/except loop yourself.',
       command: 'pip install askput',
       href: 'https://github.com/1-basil/askput',
       label: 'askput on GitHub',
