@@ -14,7 +14,7 @@ const prerender = (): Plugin => ({
         `<meta property="og:description" content="${site.description}">`,
         `<meta property="og:type" content="website">`,
         site.url &&
-          `<meta property="og:url" content="${site.url}"><meta property="og:image" content="${site.url}/og.jpg"><meta name="twitter:card" content="summary_large_image">`,
+          `<link rel="canonical" href="${site.url}/"><meta property="og:url" content="${site.url}/"><meta property="og:image" content="${site.url}/og.jpg"><meta name="twitter:card" content="summary_large_image">`,
       ].filter(Boolean)
       return html
         .replace('%TITLE%', () => site.title)

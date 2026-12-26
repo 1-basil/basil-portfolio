@@ -7,7 +7,7 @@ export const site = {
   title: 'Basil S',
   description:
     'Portfolio of Basil S, a full-stack developer and computer science student who builds web platforms and mobile apps, from pitch-deck software for an angel network to augmented reality.',
-  url: 'https://basil-portfolio.amplify.app', // e.g. https://basil.is-a.dev  (used for link previews)
+  url: 'https://basils.is-a.dev', // the main address, used for link previews and search engines
   intro:
     'I’m a full-stack developer. I build web platforms and mobile apps, from the screen people touch to the servers behind it.',
   /** Shown on the ID card. For a photo, put photo.jpg in /public and write './photo.jpg'. */
@@ -104,6 +104,7 @@ export const projects: Record<string, Project> = {
     ],
     role: 'Part of my work at SIAN. It’s still in development.',
     stack: ['Next.js', 'FastAPI', 'Postgres', 'Moodle', 'MinIO', 'Docker', 'Gemini'],
+    link: { label: 'buildforsouth.com', href: 'https://buildforsouth.com/' },
   },
   arsenal: {
     id: 'arsenal',
