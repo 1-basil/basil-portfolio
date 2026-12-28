@@ -60,7 +60,7 @@ const project = (p: Project, place: Place) =>
     ${actions(p.name, p.live, p.link)}`,
   )
 
-export function render(): string {
+export function render(blogHref: string): string {
   const contacts = [
     link(contact.github, 'GitHub'),
     contact.linkedin && link(contact.linkedin, 'LinkedIn'),
@@ -76,6 +76,7 @@ export function render(): string {
   <nav aria-label="Main">
     <a href="#sian">Work</a>
     <a href="#about">About</a>
+    <a href="${esc(blogHref)}">Blog</a>
     <a href="#contact">Contact</a>
   </nav>
 </header>
